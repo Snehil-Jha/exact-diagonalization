@@ -1,0 +1,6 @@
+prelims
+*.pdf
+
+.ipynb_checkpoints/
+
+.vscode/
